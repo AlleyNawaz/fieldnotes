@@ -1,0 +1,132 @@
+{
+  "width": 1080,
+  "height": 1350,
+  "fps": 30,
+  "duration": 15.0,
+  "endCardStart": 13.0,
+  "script": "Can you get inside without using stairs? With FieldNotes, people with an Agent ID can claim a task, check the entrance, and record proof of their report.",
+  "taskTitle": "Check an accessible entrance",
+  "headerCrop": [0, 0, 1080, 207],
+  "headerY": 20,
+  "captionY": 252,
+  "captionSize": 52,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 2.95,
+      "text": "Can you get inside\nwithout using stairs?"
+    },
+    {
+      "start": 3.65,
+      "end": 5.1,
+      "text": "With FieldNotes,"
+    },
+    {
+      "start": 5.4,
+      "end": 7.35,
+      "text": "people with an Agent ID"
+    },
+    {
+      "start": 7.35,
+      "end": 8.85,
+      "text": "can claim a task,"
+    },
+    {
+      "start": 9.05,
+      "end": 10.35,
+      "text": "check the entrance,"
+    },
+    {
+      "start": 10.55,
+      "end": 12.8,
+      "text": "and record proof\nof their report."
+    }
+  ],
+  "shots": [
+    {
+      "id": "opening",
+      "start": 0.0,
+      "end": 3.65,
+      "capture": "01-open.png",
+      "crop": [48, 6524, 1032, 7194],
+      "x": 48,
+      "y": 435,
+      "width": 984
+    },
+    {
+      "id": "claim",
+      "start": 3.65,
+      "end": 7.3,
+      "capture": "01-open.png",
+      "crop": [48, 6910, 1032, 7575],
+      "x": 48,
+      "y": 435,
+      "width": 984
+    },
+    {
+      "id": "claimed",
+      "start": 7.3,
+      "end": 8.95,
+      "capture": "02-claimed.png",
+      "crop": [48, 6524, 1032, 7405],
+      "x": 48,
+      "y": 395,
+      "width": 984
+    },
+    {
+      "id": "selected",
+      "start": 8.95,
+      "end": 10.55,
+      "capture": "03-selected.png",
+      "crop": [48, 8000, 1032, 8705],
+      "x": 48,
+      "y": 385,
+      "width": 984,
+      "report": true,
+      "reportFile": "assets/entrance-check.txt"
+    },
+    {
+      "id": "review",
+      "start": 10.55,
+      "end": 11.65,
+      "capture": "04-review.png",
+      "crop": [48, 8392, 1032, 9145],
+      "x": 48,
+      "y": 420,
+      "width": 984
+    },
+    {
+      "id": "submitted",
+      "start": 11.65,
+      "end": 13.0,
+      "capture": "05-submitted.png",
+      "crop": [48, 6524, 1032, 7405],
+      "x": 48,
+      "y": 395,
+      "width": 984
+    }
+  ],
+  "clicks": [
+    {
+      "start": 6.1,
+      "at": 7.12,
+      "end": 7.3,
+      "from": [840, 1180],
+      "to": [695, 985]
+    },
+    {
+      "start": 9.75,
+      "at": 10.4,
+      "end": 10.55,
+      "from": [880, 1160],
+      "to": [730, 974]
+    },
+    {
+      "start": 10.95,
+      "at": 11.5,
+      "end": 11.65,
+      "from": [820, 1170],
+      "to": [595, 1008]
+    }
+  ]
+}

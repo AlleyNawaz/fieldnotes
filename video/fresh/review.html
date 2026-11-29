@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Narrated FieldNotes video review</title>
+<style>
+  body { margin: 0; background: #f7f7f0; color: #193e31; font: 16px system-ui; text-align: center; }
+  main { padding: 24px; }
+  video { width: 360px; max-width: 92vw; height: auto; display: block; margin: 18px auto; border: 1px solid #d2d9ce; }
+  button { padding: 12px 20px; background: #234f3b; color: #f7f7f0; border: 0; border-radius: 6px; font: inherit; cursor: pointer; }
+  p { font-size: 14px; color: #58685f; }
+</style>
+<main>
+  <h1>FieldNotes · Narrated X Demo</h1>
+  <p>1080 × 1350 (4:5) · 30 fps · H.264 + AAC voiceover</p>
+  <button id="play">Play with sound</button>
+  <p id="status" role="status">Loading MP4…</p>
+  <video id="video" controls playsinline preload="auto" src="../output/fieldnotes-x-demo.mp4"></video>
+</main>
+<script>
+  const v = document.querySelector('video'), s = document.querySelector('#status')
+  v.onloadedmetadata = () => s.textContent = `${v.videoWidth} × ${v.videoHeight} · ${v.duration.toFixed(2)} seconds`
+  document.querySelector('#play').onclick = () => { v.currentTime = 0; v.muted = false; v.play() }
+  v.ontimeupdate = () => s.textContent = `Playing: ${v.currentTime.toFixed(2)} / ${v.duration.toFixed(2)}s`
+  v.onended = () => { s.textContent = `Finished: ${v.duration.toFixed(2)}s`; document.title = 'PASS FieldNotes narrated review' }
+  v.onerror = () => s.textContent = 'Playback error: ' + v.error?.message
+</script>
+</html>

@@ -1,0 +1,6 @@
+.venv/
+node_modules/
+source/__pycache__/
+captures/desktop540/
+output/frame-*.png
+output/*.zip

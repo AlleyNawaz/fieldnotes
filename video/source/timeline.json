@@ -1,0 +1,167 @@
+{
+  "width": 1080,
+  "height": 1350,
+  "fps": 30,
+  "duration": 15,
+  "endCardStart": 12.5,
+  "script": "A map can show you the entrance. But can you get in? With FieldNotes, Agent ID holders claim a task, check it in person, and record the report\u2019s fingerprint on-chain.",
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.25,
+      "text": "A map can show you\nthe entrance."
+    },
+    {
+      "start": 2.4,
+      "end": 3.5,
+      "text": "But can you get in?"
+    },
+    {
+      "start": 3.65,
+      "end": 4.9,
+      "text": "With FieldNotes,"
+    },
+    {
+      "start": 5.0,
+      "end": 6.7,
+      "text": "Agent ID holders\nclaim a task,"
+    },
+    {
+      "start": 6.8,
+      "end": 8.4,
+      "text": "check it in person,"
+    },
+    {
+      "start": 8.5,
+      "end": 10.1,
+      "text": "and record the report\u2019s"
+    },
+    {
+      "start": 10.2,
+      "end": 12.25,
+      "text": "fingerprint on-chain."
+    }
+  ],
+  "shots": [
+    {
+      "id": "opening",
+      "start": 0,
+      "end": 3.5,
+      "capture": "01-open.png",
+      "crop": [
+        32,
+        2494,
+        688,
+        2990
+      ],
+      "y": 400
+    },
+    {
+      "id": "claim",
+      "start": 3.5,
+      "end": 5.5,
+      "capture": "01-open.png",
+      "crop": [
+        32,
+        2820,
+        688,
+        3242
+      ],
+      "y": 400
+    },
+    {
+      "id": "claimed",
+      "start": 5.5,
+      "end": 7.0,
+      "capture": "02-claimed.png",
+      "crop": [
+        32,
+        2494,
+        688,
+        3130
+      ],
+      "y": 350
+    },
+    {
+      "id": "selected",
+      "start": 7.0,
+      "end": 8.85,
+      "capture": "03-selected.png",
+      "crop": [
+        64,
+        3536,
+        656,
+        3964
+      ],
+      "y": 350,
+      "report": true
+    },
+    {
+      "id": "review",
+      "start": 8.85,
+      "end": 10.1,
+      "capture": "04-review.png",
+      "crop": [
+        66,
+        3808,
+        654,
+        4258
+      ],
+      "y": 400
+    },
+    {
+      "id": "submitted",
+      "start": 10.1,
+      "end": 12.5,
+      "capture": "05-submitted.png",
+      "crop": [
+        32,
+        2494,
+        688,
+        3130
+      ],
+      "y": 350
+    }
+  ],
+  "clicks": [
+    {
+      "start": 4.7,
+      "at": 5.4,
+      "end": 5.5,
+      "from": [
+        875,
+        1120
+      ],
+      "to": [
+        750,
+        900
+      ]
+    },
+    {
+      "start": 8.15,
+      "at": 8.78,
+      "end": 8.85,
+      "from": [
+        930,
+        1040
+      ],
+      "to": [
+        700,
+        1005
+      ]
+    },
+    {
+      "start": 9.35,
+      "at": 10.0,
+      "end": 10.1,
+      "from": [
+        840,
+        1000
+      ],
+      "to": [
+        300,
+        1000
+      ]
+    }
+  ]
+}

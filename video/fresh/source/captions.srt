@@ -1,0 +1,25 @@
+1
+00:00:00,000 --> 00:00:02,950
+Can you get inside
+without using stairs?
+
+2
+00:00:03,650 --> 00:00:05,100
+With FieldNotes,
+
+3
+00:00:05,400 --> 00:00:07,350
+people with an Agent ID
+
+4
+00:00:07,350 --> 00:00:08,850
+can claim a task,
+
+5
+00:00:09,050 --> 00:00:10,350
+check the entrance,
+
+6
+00:00:10,550 --> 00:00:12,800
+and record proof
+of their report.

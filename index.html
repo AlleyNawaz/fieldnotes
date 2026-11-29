@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Useful observations. Better community maps. Claim a field task with Agent ID and share verifiable evidence with a curator.">
+  <meta name="theme-color" content="#234f3b">
+  <title>FieldNotes | Community mapping</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tasks">Skip to tasks</a>
+  <header class="top"><div class="wrap nav">
+    <a class="brand" href="./" aria-label="FieldNotes home"><span class="brand-mark" aria-hidden="true">↗</span>FieldNotes<span class="brand-dot">.</span></a>
+    <div class="nav-actions"><a href="#how-it-works" class="help-link">How it works</a><button id="wallet" class="secondary" hidden>Connect wallet</button><span id="mode" class="mode">Demo · sample board</span></div>
+  </div></header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="hero-copy"><p class="eyebrow">A little fieldwork. A better map.</p>
+        <h1 id="intro-title">Put your neighbourhood<br> on a better map.</h1>
+        <p>Check a water point, an entrance, or a crossing. Claim a task with Agent ID, then share a field report the curator can verify.</p>
+        <a class="button" href="#tasks">Explore field tasks <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="contour" aria-hidden="true"><svg viewBox="0 0 400 260" fill="none"><g stroke="currentColor"><path d="M-35 170C30 210 20 35 140 30S205 200 310 120 450 130 455 20"/><path d="M-35 190C50 235 45 53 140 53S200 224 322 141 470 156 473 20"/><path d="M-35 215C65 255 62 77 140 77S211 246 339 164 490 180 497 20"/><path d="M-35 240C79 280 77 101 140 101S220 270 352 188 508 205 520 20"/><path d="M-35 148C4 188 -5 8 140 8S210 175 292 97 430 102 431 20"/></g><path d="M140 56v61m-30-30h60" stroke="currentColor"/><circle cx="140" cy="87" r="7" fill="currentColor"/></svg><span>Observe locally. Record with care.</span></div>
+    </section>
+    <section class="connection" aria-label="Board and wallet status"><div role="status" aria-live="polite" aria-atomic="true"><strong id="connection-title">A working demo, without a wallet.</strong><p id="connection-detail">Every task and interaction here is a sample. Nothing is sent on-chain. Your changes reset on reload.</p></div><button id="reset-demo" class="text-button">Reset demo</button><button id="refresh" class="text-button" hidden>Refresh board</button></section>
+    <div id="feedback" class="feedback" hidden><p id="status" role="status" aria-live="polite" aria-atomic="true"></p><div id="transaction"></div></div>
+    <div class="workspace">
+      <section id="tasks" tabindex="-1" aria-labelledby="tasks-title">
+        <div class="section-heading"><div><p class="eyebrow">THE TASK BOARD</p><h2 id="tasks-title">Small checks. Useful answers.</h2></div><span id="task-count" class="muted"></span></div>
+        <p id="board-status" class="sr-only" role="status" aria-live="polite"></p>
+        <div id="board" aria-busy="true"><p>Loading field tasks…</p></div>
+        <nav id="pagination" aria-label="Task pages" hidden><button id="newer" class="secondary">Newer tasks</button><span id="page-info"></span><button id="older" class="secondary">Older tasks</button></nav>
+        <form id="jump" class="inline-form" hidden><label>Go to task number<input name="task" type="number" min="1" step="1" required placeholder="e.g. 1"></label><button class="secondary">Find task</button></form>
+        <details id="lookup" class="cli-help" hidden><summary>Check a contribution by address</summary><p>For CLI contributors and anyone following an existing report. Read-only; no wallet required.</p><form id="lookup-form"><label>Task number<input name="task" type="number" min="1" step="1" required></label><label>Contributor address<input name="contributor" required spellcheck="false" placeholder="0x…"></label><button class="secondary">Check contribution</button></form><div id="lookup-result" role="status"></div></details>
+      </section>
+      <aside id="how-it-works" aria-labelledby="how-title">
+        <p class="eyebrow">FROM FIELD TO MAP</p><h2 id="how-title">Your contribution,<br> step by step.</h2>
+        <ol class="steps"><li><strong>Claim a task</strong><p>In live mode, the signing address must hold an Agent ID. The contract checks it.</p></li><li><strong>Select your evidence</strong><p>Write a short report. Your device hashes the file; the file itself stays here.</p></li><li><strong>Review the transaction</strong><p>Check the task and hash. Approve in your wallet to record it on BNB Smart Chain.</p></li><li><strong>Share, then check back</strong><p>Send the original file privately using the curator’s instructions. They can accept it or request changes.</p></li></ol>
+        <div class="note"><strong>A match is a file check.</strong><p>A matching hash confirms the exact file. It cannot prove that an observation is accurate or where it was made.</p></div>
+        <a id="curator-link" href="#curator" hidden>Open curator tools ↓</a>
+        <details class="cli-help"><summary>Using the Agentic Wallet CLI?</summary><p>The public task board works without a browser wallet. Prepare a claim or evidence preview with <code>scripts/agent-call.mjs</code>. See the README for the local commands. The helper never signs or broadcasts.</p></details>
+      </aside>
+    </div>
+    <section id="curator" class="panel curator" hidden aria-labelledby="curator-title">
+      <p class="eyebrow">BOARD MANAGEMENT</p><h2 id="curator-title">Curator tools</h2><p id="curator-explainer">Publish useful instructions and review a specific version of each submission.</p>
+      <div class="curator-grid"><form id="publish"><h3>Publish a task</h3><label>Task title<input name="title" maxlength="96" required></label><label>Field instructions<textarea name="instructions" maxlength="720" rows="5" required placeholder="Where to observe, what to record, and how to send you the original file privately."></textarea></label><p class="muted">Public on-chain. Keep personal details out. Limits: 96 and 720 UTF-8 bytes.</p><button>Review publishing transaction</button></form>
+      <div><form id="review"><h3>Find a contribution</h3><label>Task number<input name="task" type="number" min="1" step="1" required></label><label>Contributor address<input name="contributor" required spellcheck="false" placeholder="0x…"></label><button class="secondary">Load submission</button></form><div id="review-result"></div></div></div>
+    </section>
+  </main>
+  <footer class="wrap"><span class="brand footer-brand">FieldNotes.</span><span>Independent community mapping · Built with Agent ID</span><span id="footer-mode">Local demo. No live activity claimed.</span></footer>
+  <script type="module" src="./src.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "fieldnotes-x-video",
+  "private": true,
+  "type": "module",
+  "scripts": { "capture": "node source/capture.mjs", "render": "python3 source/render.py" },
+  "devDependencies": { "playwright": "1.62.1" }
+}

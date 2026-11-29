@@ -1,0 +1,23 @@
+{
+  "duration": 15.0,
+  "frames": 450,
+  "video": {
+    "width": 1080,
+    "height": 1350,
+    "r_frame_rate": "30/1",
+    "codec_name": "h264",
+    "pix_fmt": "yuv420p",
+    "nb_frames": "450"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 1,
+    "bit_rate": "150977"
+  },
+  "narration": true,
+  "voiceSource": "Local macOS AVSpeechSynthesizer neural voice (Martha, en-GB) converted to 48 kHz mono WAV",
+  "captureSource": "Fresh headless Brave mobile viewport (360x1000 @ 3x) of self-contained demo app with real Curator Tools task creation and interactions",
+  "bytes": 770120,
+  "output": "/Users/alinawaz/Developer/fieldnotes/video/output/fieldnotes-x-demo.mp4"
+}

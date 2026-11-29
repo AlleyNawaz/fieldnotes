@@ -1,0 +1,22 @@
+{
+  "duration": 15.0,
+  "frames": 450,
+  "video": {
+    "width": 1080,
+    "height": 1350,
+    "r_frame_rate": "30/1",
+    "codec_name": "h264",
+    "pix_fmt": "yuv420p",
+    "nb_frames": "450"
+  },
+  "narration": false,
+  "audioStreams": [],
+  "bytes": 489170,
+  "mode": "Local demo only; no on-chain transaction",
+  "captions": "Exact approved script, manually timed guide; no rendered narration",
+  "playbackVerified": "Native Brave played the exported MP4 from the start through the 15.00 second end card at a 360px viewport.",
+  "source": "Native screenshots of real demo controls and states; editorial pointer markers.",
+  "fallback": "App-task opening; no entrance footage, no narration, no audio track.",
+  "sha256": "2e35c3d2470ddbb9d371591ed2955fc801088028639b11286aff27f5df48ad49",
+  "status": "OLD SILENT DRAFT \u2014 previous script, no narration; not X-ready"
+}

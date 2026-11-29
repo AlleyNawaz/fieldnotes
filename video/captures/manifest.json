@@ -1,0 +1,32 @@
+{
+  "captureMethod": "Native Brave DevTools full-page screenshots of the actual running self-contained app. Real DOM button events invoked in the browser console; editorial cursor markers were added in the edit. No UI states or verification badges were fabricated.",
+  "viewport": {
+    "width": 360,
+    "height": 1000,
+    "deviceScaleFactor": 2
+  },
+  "taskNumber": 2,
+  "taskTitle": "Find the step-free library entrance",
+  "evidenceFile": "entrance-check.txt",
+  "evidenceBytes": 81,
+  "keccak256": "0xb4e8ee981cb4326d03e991a301cd7d98679d69923cd242798d98b4a4bc890d28",
+  "finalState": "Awaiting review",
+  "mode": "Demo \u2014 no wallet or on-chain transaction",
+  "captures": {
+    "01-open.png": {
+      "sha256": "c48dfede57352ec4dd1542d9cfb39f00afa431286b0567deb95ea47d36b20f28"
+    },
+    "02-claimed.png": {
+      "sha256": "d3f30c97f29e70bcd154085dbab247bf23abd44e5a69dc9f1d0eeceb798ce080"
+    },
+    "03-selected.png": {
+      "sha256": "a9934ec5d3ea61083c87782e2b9ae39e204999cd6fb1748c553c3d0cc06bb3a8"
+    },
+    "04-review.png": {
+      "sha256": "963b59f10fcaa4ee1160434451faacb58aa48314be02e506015235c646e41edb"
+    },
+    "05-submitted.png": {
+      "sha256": "e14e09917f9817074095c9e8b00e8aab72a11abf24099aa5a6ae94a398b65ae6"
+    }
+  }
+}
